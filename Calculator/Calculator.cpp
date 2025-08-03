@@ -1,7 +1,6 @@
 #include<iostream>
-#include<cmath>
-#include<string>
-
+#include "Calculator.h"
+/****This is a calculator proejct****/
 using namespace std;
 
 //Class-1
