@@ -2,7 +2,7 @@
 #include "Calculator.h"
 /****This is a calculator proejct****/
 using namespace std;
-//Some New chnages will be added to this codenin future
+//Some New changes will be added to this code in future
 //Class-1
 class Simplecalculator{
     protected:
